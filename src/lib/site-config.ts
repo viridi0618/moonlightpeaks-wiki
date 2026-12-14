@@ -1,4 +1,4 @@
-const fallbackSiteUrl = "https://YOUR_DOMAIN_HERE";
+const fallbackSiteUrl = "https://moonlightpeaksguide.wiki";
 
 function normalizeSiteUrl(url: string) {
   return url.replace(/\/+$/, "");
